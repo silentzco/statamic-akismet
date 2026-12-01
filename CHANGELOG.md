@@ -2,6 +2,17 @@
 
 All notable changes to `statamic-akismet` will be documented in this file.
 
+## v6.1.4 - 2026-12-01
+
+### 🐛 Fixed
+
+- Return spam queues as a list [@edalzell](https://github.com/edalzell) (#84)
+
+### 🧰 Maintenance
+
+- Bump the github-actions group with 5 updates [@[dependabot[bot]](https://github.com/apps/dependabot)](https://github.com/[dependabot[bot]](https://github.com/apps/dependabot)) (#85)
+- Replace actions version updater with Dependabot [@edalzell](https://github.com/edalzell) (#83)
+
 ## v6.1.3 - 2026-10-02
 
 ### 🐛 Fixed
