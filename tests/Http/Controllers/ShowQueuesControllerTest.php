@@ -8,7 +8,7 @@ use Statamic\Facades\User;
 it('skips queues whose form no longer exists', function () {
     Storage::fake();
     Storage::put('spam/contact_us/1.yaml', 'spam');
-    Storage::put('spam/deleted_form/1.yaml', 'spam');
+    Storage::put('spam/archived_form/1.yaml', 'spam');
 
     Form::make('contact_us')->title('Contact Us')->save();
 
