@@ -2,6 +2,12 @@
 
 All notable changes to `statamic-akismet` will be documented in this file.
 
+## v6.1.5 - 2026-12-11
+
+### 🐛 Fixed
+
+- Fix spam detail page on Forms 2 [@duncanmcclean](https://github.com/duncanmcclean) (#86)
+
 ## v6.1.4 - 2026-12-01
 
 ### 🐛 Fixed
