@@ -1,7 +1,7 @@
 <template>
     <Head :title="title" />
 
-    <Heading :level=1 size="lg" :text="title" class="mt-4"/>
+    <Header :title="title" icon="warning-diamond" />
 
     <Listing
         :actionUrl="runActionUrl"
@@ -17,7 +17,7 @@
 
 <script setup>
 import { Head } from '@statamic/cms/inertia';
-import { DropdownItem, Heading, Listing } from '@statamic/cms/ui';
+import { DropdownItem, Header, Listing } from '@statamic/cms/ui';
 
 const props = defineProps({
     columns: { type: Array },
